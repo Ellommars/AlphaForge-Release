@@ -6,8 +6,8 @@
    "about": "Sign in, find your way around, and run your first simulations.",
    "group": "Start here",
    "view": "dashboard",
-   "length": 314,
-   "youtube": "LsEwoyeLbBE",
+   "length": 387,
+   "youtube": "wypGD3_zSO0",
    "file": "/learn-media/getting-started.mp4",
    "steps": [
     {
@@ -22,106 +22,121 @@
     },
     {
      "t": 29,
-     "title": "Sign in",
+     "title": "Make your AlphaForge account",
+     "text": "An email, a username and a code. No password."
+    },
+    {
+     "t": 53,
+     "title": "Sign in to BRAIN",
      "text": "With your BRAIN email and password."
     },
     {
-     "t": 41,
+     "t": 64,
      "title": "The face check",
      "text": "When BRAIN asks for it."
     },
     {
-     "t": 51,
+     "t": 74,
      "title": "The Dashboard",
      "text": "Your numbers at a glance."
     },
     {
-     "t": 60,
+     "t": 84,
      "title": "Today's simulations",
      "text": "How many BRAIN still gives you."
     },
     {
-     "t": 67,
-     "title": "Ready to submit",
-     "text": "Checked again with BRAIN. The click is yours."
+     "t": 90,
+     "title": "Your best alphas",
+     "text": "And which tool brings the most."
     },
     {
-     "t": 78,
+     "t": 98,
      "title": "The menu",
      "text": "What you use every day."
     },
     {
-     "t": 118,
-     "title": "The engine box",
+     "t": 132,
+     "title": "Free or Premium",
+     "text": "What your plan includes."
+    },
+    {
+     "t": 154,
+     "title": "Simulations",
      "text": "What is running, on every page."
     },
     {
-     "t": 126,
+     "t": 165,
      "title": "What a tray is",
-     "text": "Four trays, ten alphas in each."
+     "text": "Four trays, ten alphas in each. One tool takes three at most."
     },
     {
-     "t": 142,
+     "t": 183,
      "title": "Open the Manual Lab",
      "text": "It looks like BRAIN's own page."
     },
     {
-     "t": 152,
+     "t": 193,
      "title": "Settings",
      "text": "Region, universe, delay and more."
     },
     {
-     "t": 165,
+     "t": 206,
      "title": "Write a formula",
      "text": "Colours and suggestions help you."
     },
     {
-     "t": 178,
+     "t": 219,
      "title": "Simulate",
      "text": "Your first run."
     },
     {
-     "t": 187,
+     "t": 231,
      "title": "Read the result",
      "text": "Sharpe, Fitness and Turnover."
     },
     {
-     "t": 204,
+     "t": 249,
      "title": "Several versions at once",
      "text": "Paste many formulas."
     },
     {
-     "t": 226,
+     "t": 271,
      "title": "Compare the versions",
      "text": "Change one thing at a time."
     },
     {
-     "t": 237,
+     "t": 281,
      "title": "History",
      "text": "Every result is saved."
     },
     {
-     "t": 249,
-     "title": "Stop a run",
-     "text": "Finished work is kept."
+     "t": 295,
+     "title": "Batches",
+     "text": "Every run, with its alphas, settings and log."
     },
     {
-     "t": 257,
+     "t": 310,
+     "title": "Pause and resume",
+     "text": "It goes on where it stopped."
+    },
+    {
+     "t": 330,
      "title": "AI is optional",
      "text": "A key, or the free offline model."
     },
     {
-     "t": 270,
+     "t": 344,
      "title": "Updates",
      "text": "Your history stays."
     },
     {
-     "t": 278,
+     "t": 351,
      "title": "Get help",
      "text": "Watch how, videos and the manual."
     },
     {
-     "t": 290,
+     "t": 363,
      "title": "Where to go next",
      "text": "Manual Lab, Template Lab, Research Lab."
     }
@@ -133,8 +148,8 @@
    "about": "Read, check, build on, describe and submit an alpha: all four tabs of the window that opens when you click one.",
    "group": "Start here",
    "view": "history",
-   "length": 253,
-   "youtube": "eACZKxkUBrs",
+   "length": 287,
+   "youtube": "rbJQZII-eE8",
    "file": "/learn-media/alpha-window.mp4",
    "steps": [
     {
@@ -148,92 +163,102 @@
      "text": "From any list in the app."
     },
     {
-     "t": 22,
+     "t": 23,
      "title": "The top part",
      "text": "Formula, ID and the four main numbers."
     },
     {
-     "t": 44,
+     "t": 54,
      "title": "All the numbers",
      "text": "Drawdown, margin, longs and shorts."
     },
     {
-     "t": 58,
+     "t": 67,
      "title": "Profit over time",
      "text": "What a good line looks like."
     },
     {
-     "t": 64,
+     "t": 73,
      "title": "Drawdown",
      "text": "How deep, and how long."
     },
     {
-     "t": 68,
+     "t": 78,
      "title": "Month by month",
      "text": "Find the bad years."
     },
     {
-     "t": 82,
+     "t": 92,
      "title": "Correlation",
      "text": "Self and production, under 0.7."
     },
     {
-     "t": 99,
+     "t": 109,
      "title": "Submission checks",
      "text": "Asked again, live on BRAIN."
     },
     {
-     "t": 108,
+     "t": 118,
      "title": "Before and after",
      "text": "Does your whole book get better?"
     },
     {
-     "t": 121,
+     "t": 131,
      "title": "Robustness",
      "text": "Six more tests, no simulation."
     },
     {
-     "t": 138,
+     "t": 150,
      "title": "Swap fields",
      "text": "The same formula with other fields."
     },
     {
-     "t": 152,
+     "t": 163,
      "title": "Other markets",
      "text": "The same formula in other regions."
     },
     {
-     "t": 160,
+     "t": 172,
      "title": "Rotate and decorrelate",
      "text": "Other operators, less correlation."
     },
     {
-     "t": 171,
-     "title": "Change it by hand",
-     "text": "Edit, and simulate right here."
+     "t": 182,
+     "title": "Re-tune",
+     "text": "The same formula with other settings."
     },
     {
-     "t": 181,
+     "t": 192,
+     "title": "Copy check",
+     "text": "Too close to one you submitted?"
+    },
+    {
+     "t": 201,
+     "title": "Clone alpha",
+     "text": "Into the Manual Lab, with all its settings."
+    },
+    {
+     "t": 214,
      "title": "Colours, stars and tags",
      "text": "Saved on BRAIN too."
     },
     {
-     "t": 190,
+     "t": 224,
      "title": "Power Pool rules",
      "text": "Tag, description and limits."
     },
     {
-     "t": 202,
+     "t": 235,
      "title": "AI description",
      "text": "Written from your formula."
     },
     {
-     "t": 214,
+     "t": 248,
      "title": "Submit",
      "text": "Only your own click does it."
     },
     {
-     "t": 228,
+     "t": 262,
      "title": "A good order",
      "text": "What to look at first."
     }
@@ -245,8 +270,8 @@
    "about": "Set up an API key or the free offline model, and see every page where the AI can help.",
    "group": "Start here",
    "view": "settings",
-   "length": 274,
-   "youtube": "LqZROOSo7kM",
+   "length": 282,
+   "youtube": "bFblGceY-PY",
    "file": "/learn-media/ai-help.mp4",
    "steps": [
     {
@@ -265,7 +290,7 @@
      "text": "Provider, key and test."
     },
     {
-     "t": 48,
+     "t": 47,
      "title": "Set a limit",
      "text": "So it never costs too much."
     },
@@ -285,67 +310,67 @@
      "text": "It can also do the work."
     },
     {
-     "t": 110,
+     "t": 111,
      "title": "Read the answer",
      "text": "And check it with a simulation."
     },
     {
-     "t": 123,
+     "t": 124,
+     "title": "Give it your notes",
+     "text": "The AI reads them with your questions."
+    },
+    {
+     "t": 140,
      "title": "Unattended Agent",
      "text": "One goal, and it works alone."
     },
     {
-     "t": 140,
+     "t": 156,
      "title": "What it may do",
      "text": "And what it can never do."
     },
     {
-     "t": 152,
+     "t": 168,
      "title": "Research Lab",
      "text": "Templates and better versions."
     },
     {
-     "t": 163,
+     "t": 180,
      "title": "Operator Lab",
      "text": "Which operators to try."
     },
     {
-     "t": 169,
+     "t": 185,
      "title": "Super Alpha",
      "text": "Selection and Combo ideas."
     },
     {
-     "t": 178,
+     "t": 194,
      "title": "Decorrelator",
      "text": "Ten new versions of one idea."
     },
     {
-     "t": 186,
+     "t": 203,
      "title": "Osmosis and Power Pool",
      "text": "Your rules in normal words."
     },
     {
-     "t": 207,
+     "t": 223,
      "title": "Descriptions",
      "text": "Written from your formula."
     },
     {
-     "t": 216,
+     "t": 232,
      "title": "LLM console",
      "text": "Follow the AI, and redirect a run."
     },
     {
-     "t": 234,
-     "title": "Teach it what you know",
-     "text": "Your notes as ideas to test."
-    },
-    {
-     "t": 242,
+     "t": 250,
      "title": "Keep it cheap",
      "text": "Four habits."
     },
     {
-     "t": 257,
+     "t": 265,
      "title": "Get good answers",
      "text": "Four more habits."
     }
@@ -357,8 +382,8 @@
    "about": "Fill formulas with many datafields, one or several gaps at a time, and simulate them in one run.",
    "group": "Making alphas",
    "view": "generate",
-   "length": 463,
-   "youtube": "tttepWUBe4w",
+   "length": 462,
+   "youtube": "X2l4_cHZWgA",
    "file": "/learn-media/template-lab.mp4",
    "steps": [
     {
@@ -397,7 +422,7 @@
      "text": "How many simulations each slot may use. Set all gives them the same."
     },
     {
-     "t": 130,
+     "t": 129,
      "title": "3. Data",
      "text": "Click the datasets you want. Fewer alphas means less crowded."
     },
@@ -407,72 +432,67 @@
      "text": "Open the field browser, sort by alpha count, tick the ones you like."
     },
     {
-     "t": 180,
-     "title": "Free simulations",
-     "text": "Underutilized fields only. They do not count toward your 5,000 a day."
-    },
-    {
-     "t": 189,
+     "t": 179,
      "title": "MATRIX and VECTOR",
      "text": "Tick the operators AlphaForge may add. Start with vec_avg."
     },
     {
-     "t": 206,
+     "t": 196,
      "title": "An alpha with three fields",
      "text": "A name you type stays fixed. Only the gaps change."
     },
     {
-     "t": 220,
+     "t": 210,
      "title": "Change one field",
      "text": "One gap: write {f}, without a number."
     },
     {
-     "t": 231,
+     "t": 221,
      "title": "Change two or three",
      "text": "Number the gaps: {f1}, {f2}, {f3}."
     },
     {
-     "t": 259,
+     "t": 249,
      "title": "Same or different datasets",
      "text": "Where {f1} and {f2} come from. Same dataset is good for ratios."
     },
     {
-     "t": 290,
+     "t": 280,
      "title": "Choose the data for each gap",
      "text": "A category, a dataset, or exact field names for {f1}, {f2} and {f3}."
     },
     {
-     "t": 320,
+     "t": 310,
      "title": "Check the pairing plan",
      "text": "One line that sums up your choices. Red means they do not fit together."
     },
     {
-     "t": 335,
+     "t": 325,
      "title": "4. How to run",
      "text": "Spread evenly, or Smart search with a larger budget."
     },
     {
-     "t": 348,
+     "t": 337,
      "title": "When it stops, and trays",
      "text": "After the budget, when one passes, or when you stop it. Your account has 4 trays."
     },
     {
-     "t": 376,
+     "t": 367,
      "title": "Start and follow the run",
      "text": "Each line is one finished alpha. You can open other pages meanwhile."
     },
     {
-     "t": 410,
+     "t": 409,
      "title": "Read the results",
      "text": "Sort by Sharpe in History. Red labels show which check failed."
     },
     {
-     "t": 421,
+     "t": 419,
      "title": "Check the good ones",
      "text": "Open an alpha, then check its correlation, one alpha at a time."
     },
     {
-     "t": 442,
+     "t": 441,
      "title": "Save a template",
      "text": "Save to library keeps it under your own templates."
     }
@@ -485,8 +505,8 @@
    "group": "Making alphas",
    "view": "research-lab",
    "part": "oplab",
-   "length": 202,
-   "youtube": "rfwWE_nwF7U",
+   "length": 246,
+   "youtube": "6PGZO2v8Np4",
    "file": "/learn-media/operator-lab.mp4",
    "steps": [
     {
@@ -495,72 +515,77 @@
      "text": "Better operators for a formula you have."
     },
     {
-     "t": 14,
+     "t": 15,
      "title": "Two reasons",
      "text": "A better alpha, and Genius."
     },
     {
-     "t": 35,
+     "t": 36,
      "title": "Paste or load",
      "text": "The settings come with the ID."
     },
     {
-     "t": 49,
+     "t": 62,
      "title": "Operators become slots",
      "text": "The fields stay the same."
     },
     {
-     "t": 62,
+     "t": 75,
      "title": "The AI picks",
      "text": "And says why."
     },
     {
-     "t": 73,
+     "t": 87,
      "title": "Choose yourself",
      "text": "Only operators that fit."
     },
     {
-     "t": 82,
+     "t": 96,
      "title": "Quick buttons",
      "text": "Family, unused, keep as is."
     },
     {
-     "t": 96,
+     "t": 109,
      "title": "Options",
      "text": "How many, unused first, your goal."
     },
     {
-     "t": 107,
-     "title": "One slot or all",
-     "text": "How to learn the most."
+     "t": 120,
+     "title": "How many to change",
+     "text": "One, two, or all operators in each version."
     },
     {
-     "t": 125,
+     "t": 142,
+     "title": "How many versions",
+     "text": "Spread evenly when more are possible."
+    },
+    {
+     "t": 153,
      "title": "The new versions",
      "text": "See each change."
     },
     {
-     "t": 135,
+     "t": 169,
      "title": "Simulate",
      "text": "Right here, or in the Manual Lab."
     },
     {
-     "t": 145,
+     "t": 182,
      "title": "Compare",
      "text": "Keep the winner, go on."
     },
     {
-     "t": 155,
+     "t": 199,
      "title": "Operator coverage",
      "text": "What you used this quarter."
     },
     {
-     "t": 164,
+     "t": 207,
      "title": "Find new operators",
      "text": "And add them with a click."
     },
     {
-     "t": 176,
+     "t": 219,
      "title": "Get the best out of it",
      "text": "Six habits that help."
     }
